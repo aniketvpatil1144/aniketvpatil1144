@@ -1,8 +1,6 @@
 ## Hi, I'm Aniket 👋
 
-**Senior Data Analyst** in Pune, India · open to **Senior Data Analyst, Business Analyst and Data Engineer** roles
-
-Power BI · SQL · Python · ETL · Requirements · KPI design
+**Senior Data Analyst** in Pune, India · Power BI · SQL · Advanced Excel · E-commerce and quick-commerce analytics
 
 I turn raw marketplace data into dashboards that help teams decide what to stock, where to sell and which brands need attention. Nearly 3 years in business intelligence, tracking GMV, revenue and inventory for 15+ brands on Amazon, Flipkart, Myntra, Blinkit, Zepto and Swiggy Instamart.
 
@@ -15,11 +13,12 @@ I turn raw marketplace data into dashboards that help teams decide what to stock
 | Project | Tools |
 |---------|-------|
 | [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/quick-commerce-sales-analysis): SQL analysis plus a 5-page Power BI report on 19,656 rows of sample sales data | MySQL, Power BI, DAX |
-| [Portfolio website](https://aniketvpatil1144.github.io): role-aware portfolio (Data Analyst / Business Analyst / Data Engineer) with a live 9-page dashboard and 6 interactive case studies | HTML, JavaScript |
+| [Service BU revenue tracker](https://github.com/aniketvpatil1144/service-bu-revenue-tracker): revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin for a 6-vertical services BU (sample data) | MySQL, Power BI, DAX, Excel |
+| [Portfolio website](https://aniketvpatil1144.github.io): portfolio with 5 projects, two live interactive dashboards and 4 case studies | HTML, JavaScript |
 
 ### Tools
 
-`Power BI` `DAX` `Power Query` `SQL` `MySQL` `Python` `Pandas` `Advanced Excel` `Tableau`
+`Power BI` `DAX` `Power Query` `SQL` `MySQL` `Advanced Excel` `Power Pivot` `Tableau`
 
 ### Contact
 
