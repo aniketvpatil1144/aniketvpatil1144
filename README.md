@@ -13,7 +13,7 @@ I turn raw marketplace data into dashboards that help teams decide what to stock
 | Project | Tools |
 |---------|-------|
 | [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/quick-commerce-sales-analysis): SQL analysis plus a 5-page Power BI report on 19,656 rows of sample sales data | MySQL, Power BI, DAX |
-| [Service BU revenue tracker](https://github.com/aniketvpatil1144/service-bu-revenue-tracker): revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin for a 6-vertical services BU (sample data) | MySQL, Power BI, DAX, Excel |
+| [Growth Desk: Revenue, Forecast & DSO Tracker](https://github.com/aniketvpatil1144/growth-desk-tracker): revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin for a sample 6-vertical digital agency | MySQL, Power BI, DAX, Excel |
 | [Portfolio website](https://aniketvpatil1144.github.io): portfolio with 5 projects, two live interactive dashboards and 4 case studies | HTML, JavaScript |
 
 ### Tools
