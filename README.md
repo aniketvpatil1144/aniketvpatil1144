@@ -13,13 +13,14 @@ I turn raw marketplace data into dashboards that help teams decide what to stock
 | Project | Tools |
 |---------|-------|
 | [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/Quick-Commerce-Sales-Analysis): SQL analysis plus a 5-page Power BI report on 19,656 rows of sample sales data | MySQL, Power BI, DAX |
+| [Demand forecasting & reorder planning](https://github.com/aniketvpatil1144/Quick-Commerce-Demand-Forecasting): 3 forecasting models backtested on 10 products (15.9% WAPE vs 29.4% baseline), December forecast and a reorder plan that flags stock-outs | Python, pandas, scikit-learn, statsmodels |
 | [Growth Desk: Revenue, Forecast & DSO Tracker](https://github.com/aniketvpatil1144/Growth-desk-tracker): revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin for a sample 6-vertical digital agency | MySQL, Power BI, DAX, Excel |
 | [Portfolio website](https://aniketvpatil1144.github.io): portfolio with 5 projects, two live interactive dashboards and 4 case studies | HTML, JavaScript |
 | [Data Learning Series](https://github.com/aniketvpatil1144/Data_Learning_Series): free beginner-to-advanced guides for data careers, covering SQL, Excel, Power BI, Python, statistics, data engineering, ML and Gen AI | PDF guides |
 
 ### Tools
 
-`Power BI` `DAX` `Power Query` `SQL` `MySQL` `Advanced Excel` `Power Pivot` `Python` `Tableau`
+`Power BI` `DAX` `Power Query` `SQL` `MySQL` `Advanced Excel` `Power Pivot` `Python` `pandas` `scikit-learn` `Tableau`
 
 ### Contact
 
