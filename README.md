@@ -12,6 +12,7 @@ I turn raw marketplace data into dashboards that help teams decide what to stock
 
 | Project | Tools |
 |---------|-------|
+| [E-commerce & Quick-Commerce P&L Analytics](https://github.com/aniketvpatil1144/Ecom-Qcomm-PnL-Analytics-PowerBI): 11-page Power BI P&L dashboard across Amazon, Flipkart, Blinkit, Zepto, Instamart and D2C (MRP to CM3 profit, stock-outs, ads, cohorts), with a star schema, 245 DAX measures, calculation groups and RLS | Power BI, DAX, Power Query |
 | [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/Quick-Commerce-Sales-Analysis): SQL analysis plus a 5-page Power BI report on 19,656 rows of sample sales data | MySQL, Power BI, DAX |
 | [Demand forecasting & reorder planning](https://github.com/aniketvpatil1144/Quick-Commerce-Demand-Forecasting): 3 forecasting models backtested on 10 products (15.9% WAPE vs 29.4% baseline), December forecast and a reorder plan that flags stock-outs | Python, pandas, scikit-learn, statsmodels |
 | [Growth Desk: Revenue, Forecast & DSO Tracker](https://github.com/aniketvpatil1144/Growth-desk-tracker): revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin for a sample 6-vertical digital agency | MySQL, Power BI, DAX, Excel |
