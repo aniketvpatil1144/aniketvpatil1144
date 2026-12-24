@@ -134,6 +134,7 @@ I turn raw marketplace data into dashboards that help teams decide **what to sto
 ## 📈 Results in numbers
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
 xychart-beta
     title "Demand forecast error (WAPE %, lower is better)"
     x-axis ["Naive baseline", "My best model"]
@@ -165,13 +166,9 @@ flowchart LR
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aniketvpatil1144&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=aniketvpatil1144&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketvpatil1144&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
     <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketvpatil1144&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
