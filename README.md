@@ -66,7 +66,6 @@ I turn raw marketplace data into dashboards that help teams decide **what to sto
   <br>
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
   <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
@@ -132,12 +131,12 @@ Raw CSVs → staging → intermediate → star schema → 5 business marts. **21
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [Quick-Commerce Decision Lab](https://github.com/aniketvpatil1144/Quick-Commerce-Decision-Lab) · [▶ live app](https://aniketvpatil1144.github.io/Quick-Commerce-Decision-Lab/)
-<a href="https://aniketvpatil1144.github.io/Quick-Commerce-Decision-Lab/"><img src="https://raw.githubusercontent.com/aniketvpatil1144/Quick-Commerce-Decision-Lab/HEAD/images/01_free_delivery_simulator.png" alt="Free-delivery simulator" /></a>
+### 👥 [Olist customer segmentation](https://github.com/aniketvpatil1144/Olist-Customer-Segmentation-RFM)
+<a href="https://github.com/aniketvpatil1144/Olist-Customer-Segmentation-RFM"><img src="https://raw.githubusercontent.com/aniketvpatil1144/Olist-Customer-Segmentation-RFM/HEAD/images/01_rfm_segments.png" alt="RFM segments" /></a>
 
-A Streamlit app that runs **in your browser, no server**: free-delivery profit simulator, A/B test sample-size planner, and demand & reorder planner.
+RFM segments + a repeat-purchase model for 95k real customers. Found that a BRL 15 second-order voucher **loses money at every cut-off**.
 
-`Streamlit` `stlite` `pandas` `Altair`
+`DuckDB SQL` `Python` `scikit-learn`
 
 </td>
 </tr>
@@ -149,10 +148,9 @@ A Streamlit app that runs **in your browser, no server**: free-delivery profit s
 
 | Project | What it is | Tools |
 |---|---|---|
-| 👥 [Olist customer segmentation](https://github.com/aniketvpatil1144/Olist-Customer-Segmentation-RFM) | RFM segments + a repeat-purchase model for 95k real customers, with campaign economics | DuckDB SQL, scikit-learn |
 | 📊 [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/Quick-Commerce-Sales-Analysis) | SQL analysis + a 5-page Power BI report on 19,656 rows of sales data | MySQL, Power BI, DAX |
 | 🎯 [Growth Desk tracker](https://github.com/aniketvpatil1144/Growth-desk-tracker) | revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin | MySQL, Power BI, Excel |
-| 🌐 [Portfolio website](https://aniketvpatil1144.github.io) | 11 projects, live interactive dashboards, case studies and free notes | HTML, JavaScript |
+| 🌐 [Portfolio website](https://aniketvpatil1144.github.io) | 10 projects, live interactive dashboards, case studies and free notes | HTML, JavaScript |
 | 📚 [Data Learning Series](https://github.com/aniketvpatil1144/Data_Learning_Series) | free guides + quick notes: SQL, Excel, Power BI, Python, PySpark, AWS, Gen AI | PDF notes |
 
 </details>
