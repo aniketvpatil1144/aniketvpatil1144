@@ -24,7 +24,7 @@ I turn raw marketplace data into dashboards that help teams decide **what to sto
 - 📦 Inventory planning, demand forecasting and revenue forecasting
 - 🧪 Experimentation and statistics: A/B tests, CUPED, confidence intervals
 - 🎓 MBA in IT & Business Analytics · PG Diploma in Advanced Computing (C-DAC)
-- 📚 I write free study notes for people learning data ([8 quick notes, 259 pages](https://github.com/aniketvpatil1144/Data_Learning_Series/tree/main/Quick_Notes))
+- 📚 I write free study notes for people learning data: 84 notes, 1,362 pages ([Data Analyst](https://github.com/aniketvpatil1144/Data_Analyst_Series) · [Data Engineering](https://github.com/aniketvpatil1144/Data_Engineering_Series) · [Data Science](https://github.com/aniketvpatil1144/Data_Science_Series))
 
 <details>
 <summary><b>🎯 What I can do for your team</b> (click to open)</summary>
@@ -151,7 +151,9 @@ RFM segments + a repeat-purchase model for 95k real customers. Found that a BRL 
 | 📊 [Quick-commerce sales analysis](https://github.com/aniketvpatil1144/Quick-Commerce-Sales-Analysis) | SQL analysis + a 5-page Power BI report on 19,656 rows of sales data | MySQL, Power BI, DAX |
 | 🎯 [Growth Desk tracker](https://github.com/aniketvpatil1144/Growth-desk-tracker) | revenue vs target with RAG, forecast accuracy, full-year outlook, DSO and margin | MySQL, Power BI, Excel |
 | 🌐 [Portfolio website](https://aniketvpatil1144.github.io) | 10 projects, live interactive dashboards, case studies and free notes | HTML, JavaScript |
-| 📚 [Data Learning Series](https://github.com/aniketvpatil1144/Data_Learning_Series) | free guides + quick notes: SQL, Excel, Power BI, Python, PySpark, AWS, Gen AI | PDF notes |
+| 📊 [Data Analyst Series](https://github.com/aniketvpatil1144/Data_Analyst_Series) | 21 notes, 607 pages: SQL, Excel, Power BI, Tableau, Python, statistics, business metrics | PDF notes |
+| 🛠️ [Data Engineering Series](https://github.com/aniketvpatil1144/Data_Engineering_Series) | 34 notes, 503 pages: Python, SQL, dbt, Airflow, Spark, Kafka, Databricks, AWS, Azure | PDF notes |
+| 🤖 [Data Science Series](https://github.com/aniketvpatil1144/Data_Science_Series) | 29 notes, 252 pages: statistics, ML, boosting, time series, NLP, LLMs, MLOps | PDF notes |
 
 </details>
 
@@ -216,8 +218,10 @@ flowchart LR
 
 | | | | |
 |---|---|---|---|
-| 🗄️ [SQL](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/SQL_Notes_Aniket_Patil.pdf) | 📊 [Power BI](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/Power_BI_Notes_Aniket_Patil.pdf) | 📗 [Excel](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/Excel_Notes_Aniket_Patil.pdf) | 🐍 [Python](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/Python_Notes_Aniket_Patil.pdf) |
-| 🐼 [NumPy · pandas · charts](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/Python_Data_Libraries_Notes_Aniket_Patil.pdf) | ⚡ [PySpark](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/PySpark_Notes_Aniket_Patil.pdf) | ☁️ [AWS for Data](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/AWS_for_Data_Notes_Aniket_Patil.pdf) | 🤖 [Gen AI](https://github.com/aniketvpatil1144/Data_Learning_Series/blob/main/Quick_Notes/Gen_AI_Notes_Aniket_Patil.pdf) |
+| 🗄️ [SQL](https://github.com/aniketvpatil1144/Data_Analyst_Series/blob/main/SQL_Notes.pdf) | 📊 [Power BI](https://github.com/aniketvpatil1144/Data_Analyst_Series/blob/main/Power_BI_Notes.pdf) | 📗 [Excel](https://github.com/aniketvpatil1144/Data_Analyst_Series/blob/main/Excel_Notes.pdf) | 🐍 [Python](https://github.com/aniketvpatil1144/Data_Analyst_Series/blob/main/Python_Notes.pdf) |
+| 🐼 [NumPy · pandas · charts](https://github.com/aniketvpatil1144/Data_Science_Series/blob/main/Python_Data_Libraries_Notes.pdf) | ⚡ [PySpark](https://github.com/aniketvpatil1144/Data_Engineering_Series/blob/main/PySpark_Notes.pdf) | ☁️ [AWS for Data](https://github.com/aniketvpatil1144/Data_Engineering_Series/blob/main/AWS_Data_Notes.pdf) | 🤖 [Gen AI](https://github.com/aniketvpatil1144/Data_Analyst_Series/blob/main/Gen_AI_Notes.pdf) |
+
+**All 84 notes (1,362 pages):** 📊 [Data Analyst Series](https://github.com/aniketvpatil1144/Data_Analyst_Series) · 🛠️ [Data Engineering Series](https://github.com/aniketvpatil1144/Data_Engineering_Series) · 🤖 [Data Science Series](https://github.com/aniketvpatil1144/Data_Science_Series) · or preview them on my [portfolio](https://aniketvpatil1144.github.io)
 
 ---
 
